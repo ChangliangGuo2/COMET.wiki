@@ -2,7 +2,7 @@ Welcome to the COMET wiki!
 **[[COMET Wiki](https://github.com/ChangliangGuo2/COMET/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)]**
 
 **COMET:**
-Large field-of-view miniature microscope for rats and larger animals. 
+Cortex-wide Observational Miniature Epifluorescence Technique enables single-cell resolution imaging of large cortical neuron populations in freely moving mice. 
 <p align="center">
   <img align="center" width="433" height="343" src="https://github.com/ChangliangGuo2/COMET/blob/main/img/Explosion.png">
 </p>
