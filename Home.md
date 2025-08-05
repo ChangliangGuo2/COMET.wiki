@@ -11,18 +11,20 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 <p dir="auto">The Miniscope_LFOV is designed to extend the capabilities of the UCLA Miniscope for head-fixed imaging in mice, and head-free imaging to larger rodents and non-human primates. This system is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
 
 <ul dir="auto">
-**Specfications**
-- **Field of View**: up to 10-mm in diameter
-- **Resolution**: single cell_ resolution
-- **Working Distance**: ~5mm working distance
-- **Illumination**: Optimized led ring excitation for even illuminiation across the field of view
-- **Optics**: customized optical system for miniature abberations across the field of view
-- **Photo-Bleaching**: _Low photo-bleaching_ even after _two hours of continuous imaging_
-- **Weight**: 3.75 grams_
-- **Impact on Subjects**: Combined with intergrated active commutator(Torque-free),essentially there is _no impact on the free behavior_ of mice even during _two hours_ of continuous imaging
-- **Orientation Sensor**: Absolute head orientation sensor
-- **Focal Adjustment**: electronic focal adjustment(optional)
-- **Imaging Performance**: _stable_ imaging performance even in the _electroshock_ paradigm and  _two hours_ of continuous imaging paradigm
+
+<li>**Specfications**</li>
+<li>- **Field of View**: up to 10-mm in diameter</li>
+<li>- **Resolution**: single cell_ resolution</li>
+<li>- **Working Distance**: ~5mm working distance</li>
+<li>- **Illumination**: Optimized led ring excitation for even illuminiation across the field of view</li>
+<li>- **Optics**: customized optical system for miniature abberations across the field of view</li>
+<li>- **Photo-Bleaching**: _Low photo-bleaching_ even after _two hours of continuous imaging_</li>
+<li>- **Weight**: 3.75 grams_</li>
+<li>- **Impact on Subjects**: Combined with intergrated active commutator(Torque-free),essentially there is _no impact on the free behavior_ of mice even during _two hours_ of continuous imaging</li>
+<li>- **Orientation Sensor**: Absolute head orientation sensor</li>
+<li>- **Focal Adjustment**: electronic focal adjustment(optional)</li>
+<li>- **Imaging Performance**: _stable_ imaging performance even in the _electroshock_ paradigm and  _two hours_ of continuous imaging paradigm</li>
+
 </ul>
 
 The Miniscope LFOV is the head-mounted miniature microscope part of the UCLA Miniscope imaging platform. The MiniLFOV interfaces to a Miniscope DAQ Box through a thin, flexible 50Ohm coaxial cable. The Miniscope DAQ Box needs to be programmed with the MiniLFOV DAQ firmware which can be found in the Built_Firmware folder of the Miniscope DAQ Firmware repository. The DAQ Box then connects to a Windows computer over USB3 and the computer needs to be running the Miniscope DAQ Software.
