@@ -1,7 +1,7 @@
 Welcome to the COMET wiki!
 **[[Miniscope V4 Wiki](https://github.com/Aharoni-Lab/Miniscope-v4/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)] [[Miniscope Wire-Free DAQ Wiki](https://github.com/Aharoni-Lab/Miniscope-Wire-Free-DAQ/wiki)] [[Miniscope-LFOV Wiki](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki)][[2021 Virtual Miniscope Workshop Recording](https://sites.google.com/metacell.us/miniscope-workshop-2021)]**
 
-**Miniscope-LFOV:**
+**COMET:**
 Large field-of-view miniature microscope for rats and larger animals. 
 <p align="center">
   <img align="center" width="433" height="343" src="https://user-images.githubusercontent.com/44171252/141358170-10a967a7-eaca-48de-96f8-a1d3fa247509.jpg">
