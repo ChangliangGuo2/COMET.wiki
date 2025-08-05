@@ -15,7 +15,7 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 ## Specifications:
 * **Field of View**: up to 10-mm in diameter
 * **Resolution**: single cell_ resolution
-* Working Distance: ~5mm working distance
+* **Working Distance**: ~5mm working distance
 * **Illumination**: Optimized led ring excitation for even illuminiation across the field of view
 * **Optics**: customized optical system for miniature abberations across the field of view
 * **Photo-Bleaching**: _Low photo-bleaching_ even after _two hours of continuous imaging
@@ -27,19 +27,19 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 
 </ul>
 
-The Miniscope LFOV is the head-mounted miniature microscope part of the UCLA Miniscope imaging platform. The MiniLFOV interfaces to a Miniscope DAQ Box through a thin, flexible 50Ohm coaxial cable. The Miniscope DAQ Box needs to be programmed with the MiniLFOV DAQ firmware which can be found in the Built_Firmware folder of the Miniscope DAQ Firmware repository. The DAQ Box then connects to a Windows computer over USB3 and the computer needs to be running the Miniscope DAQ Software.
+The COMET is inspired by UCLA opensource miniscope project. The COMET interfaces to a Miniscope DAQ Box through a thin, flexible 50Ohm coaxial cable. The Miniscope DAQ Box needs to be programmed with the COMET DAQ firmware which can be found in the Built_Firmware folder of the Miniscope DAQ Firmware repository of UCLA. The DAQ Box then connects to a Windows computer over USB3 and the computer needs to be running the Miniscope DAQ Software.
 
 ## How to build and use the Miniscope LFOV
 The COMET platform consists of 1) the head-mounted COMET, 2) Miniscope DAQ Software, and a 3) Miniscope DAQ box running 4) Miniscope DAQ Firmware. Below is how we suggest you get familiar with these projects and links to everything you need to get up and running:
 ### 1) Getting familiar with this wiki and the COMET.
 
-* Visit the [Part List](https://github.com/Aharoni-Lab/COMET/wiki/Part-List) page to understand what the COMET is built from.
-* Visit the Miniscope [Part Procurement](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Part-Procurement) and [Buyer's Guide](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Buyer's-Guide) pages for some suggested ways of procuring the necessary parts to build a COMET. Much of the Miniscope is constructed from off the shelf parts and optics but there are some custom components, namely the Miniscope body parts and the Miniscope Rigid-Flex PCB. This repository provides everything you need to fabricate these custom components yourself but we are also working with open-source distribution companies to try and make these custom components available from multiple sources at affordable pricing.
-* Visit the [Assembly](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Assembly)guide to understand how to assemble a MiniLFOV.
-* Visit the [Initial Testing of Assembled Miniscope](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Initial-Testing-of-Assembled-Miniscope) to read how to validate your system before imaging in animals.
-* For additional questions and help, visit the [Getting Help](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Getting-Help) page.
+* Visit the [Part List](https://github.com/ChangliangGuo2/COMET/wiki/Part-List) page to understand what the COMET is built from.
+* Visit the Miniscope [Part Procurement](https://github.com/ChangliangGuo2/COMET/wiki/Part-Procurement) and [Buyer's Guide](https://github.com/ChangliangGuo2/COMET/wiki/Buyer's-Guide) pages for some suggested ways of procuring the necessary parts to build a COMET. Much of the Miniscope is constructed from off the shelf parts and optics but there are some custom components, namely the Miniscope body parts and the Miniscope Rigid-Flex PCB. This repository provides everything you need to fabricate these custom components yourself but we are also working with open-source distribution companies to try and make these custom components available from multiple sources at affordable pricing.
+* Visit the [Assembly](https://github.com/ChangliangGuo2/COMET/wiki/Assembly)guide to understand how to assemble a COMET.
+* Visit the [Initial Testing of Assembled Miniscope](https://github.com/ChangliangGuo2/COMET/wiki/Initial-Testing-of-Assembled-COMET) to read how to validate your system before imaging in animals.
 
-### 2) Getting familiar with the Miniscope DAQ Software
+
+### 2) Getting familiar with the Miniscope DAQ Software from UCLA miniscope project.
 * Visit the [Miniscope-DAQ-QT-Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software) Repository,
 * Visit the [Miniscope-DAQ-QT-Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki) 
 * Visit the [Miniscope DAQ Software Releases](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) Page
