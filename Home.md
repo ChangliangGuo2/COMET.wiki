@@ -13,7 +13,7 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 <ul dir="auto">
 
 ## Specifications:
-<li>### Field of View ###: up to 10-mm in diameter</li>
+<li>**Field of View**: up to 10-mm in diameter</li>
 <li>Resolution: single cell_ resolution</li>
 <li>Working Distance: ~5mm working distance</li>
 <li>Illumination: Optimized led ring excitation for even illuminiation across the field of view</li>
