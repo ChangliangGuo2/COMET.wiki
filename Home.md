@@ -4,7 +4,7 @@ Welcome to the COMET wiki!
 **COMET:**
 Large field-of-view miniature microscope for rats and larger animals. 
 <p align="center">
-  <img align="center" width="433" height="343" src="img/Explosion.png">
+  <img align="center" width="433" height="343" src="https://github.com/ChangliangGuo2/COMET/blob/main/img/Explosion.png">
 </p>
 The goal of this Wiki, and the Miniscope project in general, is to help advance and disseminate miniature microscopy technology to the neuroscience community. While the Miniscope platform described here is not an off-the-shelf commercial solution, we have focused on making it as easy as possible for any neuroscience lab to build, use, and modify, requiring no soldering and only simple hands-on assembly. The Miniscope project, Miniscope repositories, and Miniscope.org are ongoing projects and will be routinely updated over the coming months and years.
 <p align="center" dir="auto">
