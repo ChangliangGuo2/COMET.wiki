@@ -8,7 +8,7 @@ Cortex-wide Observational Miniature Epifluorescence Technique enables single-cel
 </p>
 The goal of this Wiki, and the Miniscope project in general, is to help advance and disseminate miniature microscopy technology to the neuroscience community. While the Miniscope platform described here is not an off-the-shelf commercial solution, we have focused on making it as easy as possible for any neuroscience lab to build, use, and modify, requiring no soldering and only simple hands-on assembly. The Miniscope project, Miniscope repositories, and Miniscope.org are ongoing projects and will be routinely updated over the coming months and years.
 <p align="center" dir="auto">
-<p dir="auto">The Miniscope_LFOV is designed to extend the capabilities of the UCLA Miniscope for head-fixed imaging in mice, and head-free imaging to larger rodents and non-human primates. This system is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
+<p dir="auto">The COMET is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
 
 <ul dir="auto">
 
