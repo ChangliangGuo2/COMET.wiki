@@ -11,7 +11,7 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 <p dir="auto">The Miniscope_LFOV is designed to extend the capabilities of the UCLA Miniscope for head-fixed imaging in mice, and head-free imaging to larger rodents and non-human primates. This system is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
 
 <ul dir="auto">
-### Specfications
+**Specfications**
 - **Field of View**: up to 10-mm in diameter
 - **Resolution**: single cell_ resolution
 - **Working Distance**: ~5mm working distance
