@@ -12,18 +12,18 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 
 <ul dir="auto">
 
-<li>**Specfications**</li>
-<li>- **Field of View**: up to 10-mm in diameter</li>
-<li>- **Resolution**: single cell_ resolution</li>
-<li>- **Working Distance**: ~5mm working distance</li>
-<li>- **Illumination**: Optimized led ring excitation for even illuminiation across the field of view</li>
-<li>- **Optics**: customized optical system for miniature abberations across the field of view</li>
-<li>- **Photo-Bleaching**: _Low photo-bleaching_ even after _two hours of continuous imaging_</li>
-<li>- **Weight**: 3.75 grams_</li>
-<li>- **Impact on Subjects**: Combined with intergrated active commutator(Torque-free),essentially there is _no impact on the free behavior_ of mice even during _two hours_ of continuous imaging</li>
-<li>- **Orientation Sensor**: Absolute head orientation sensor</li>
-<li>- **Focal Adjustment**: electronic focal adjustment(optional)</li>
-<li>- **Imaging Performance**: _stable_ imaging performance even in the _electroshock_ paradigm and  _two hours_ of continuous imaging paradigm</li>
+<li>Specfications</li>
+<li>Field of View: up to 10-mm in diameter</li>
+<li>Resolution: single cell_ resolution</li>
+<li>Working Distance: ~5mm working distance</li>
+<li>Illumination: Optimized led ring excitation for even illuminiation across the field of view</li>
+<li>Optics: customized optical system for miniature abberations across the field of view</li>
+<li>Photo-Bleaching: _Low photo-bleaching_ even after _two hours of continuous imaging_</li>
+<li>Weight: 3.75 grams_</li>
+<li>Impact on Subjects: Combined with intergrated active commutator(Torque-free),essentially there is _no impact on the free behavior_ of mice even during _two hours_ of continuous imaging</li>
+<li>Orientation Sensor: Absolute head orientation sensor</li>
+<li>Focal Adjustment: electronic focal adjustment(optional)</li>
+<li>Imaging Performance: _stable_ imaging performance even in the _electroshock_ paradigm and  _two hours_ of continuous imaging paradigm</li>
 
 </ul>
 
