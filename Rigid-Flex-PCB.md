@@ -20,5 +20,5 @@ The board contains the following
 
 ## PCB Components
 <p align="center">
-  <img align="center" width="473" height="337" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Rigid-Flex_PCB.jpg">
+  <img align="center" width="473" height="337" src="https://github.com/ChangliangGuo2/COMET/blob/main/img/PCB.png">
 </p>
