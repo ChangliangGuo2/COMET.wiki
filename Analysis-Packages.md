@@ -1,2 +1,2 @@
-[Intro](https://github.com/ChangliangGuo2/COMET/tree/main/Pipeline%20for%20image%20processing) for data processing and
-https://github.com/ChangliangGuo2/COMET/tree/main/Pipeline%20for%20analysis for data analysis
+[Pipeline for image processin](https://github.com/ChangliangGuo2/COMET/tree/main/Pipeline%20for%20image%20processing) for data processing and
+[Pipeline for analysis](https://github.com/ChangliangGuo2/COMET/tree/main/Pipeline%20for%20analysis) for data analysis
